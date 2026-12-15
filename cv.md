@@ -27,9 +27,11 @@ Several papers of mine are listed under my old name, Henry Shackleton.
   * Undergraduate thesis: [Diffusional Instabilities on Curved Manifolds](/pdfs/undergradThesis.pdf)
   * Thesis advisor: Mehran Kardar  
 # Publications and preprints:     
+- M. Koike, T. Senthil, and **L. Shackleton**, *Anyon-induced magnetic order: magnetization plateau transitions from chiral spin liquids*, arXiv:2612.18673. [[link]](https://arxiv.org/abs/2612.18673)
+
 - A. Perez Fadon, P. M. Tam, **L. Shackleton**, *Anyonic Neural Network Wavefunctions*, arXiv:2610.23815. [[link]](https://arxiv.org/abs/2610.23815)
 
-- A. Feuerpfeil, **L. Shackleton**, A. Maity, R. Thomale, S. Sachdev, and Y. Iqbal, *Unifying Dirac Spin Liquids on Square and Shastry-Sutherland Lattices via Fermionic Deconfined Criticality*, accepted in SciPost Physics; arXiv:2601.19980. [[link]](https://arxiv.org/abs/2601.19980)
+- A. Feuerpfeil, **L. Shackleton**, A. Maity, R. Thomale, S. Sachdev, and Y. Iqbal, *Unifying Dirac Spin Liquids on Square and Shastry-Sutherland Lattices via Fermionic Deconfined Criticality*, SciPost Physics **21**, 111 (2026). [[journal]](https://doi.org/10.21468/SciPostPhys.21.5.111) [[arXiv]](https://arxiv.org/abs/2601.19980)
 
 - Y. Zhang, **L. Shackleton**, T. Senthil, *Pathways from a chiral superconductor to a composite Fermi liquid*, Phys. Rev. B **113**, 144510 (2026). [[link]](https://arxiv.org/abs/2509.21591)
  
@@ -67,6 +69,9 @@ Several papers of mine are listed under my old name, Henry Shackleton.
 - J. R. Frank, J. Guven, M. Kardar, and **L. Shackleton**, *Pinning of diffusional patterns by non-uniform curvature*, Europhysics Letters **127**, 48001 (2019). [[link]](https://doi.org/10.1209/0295-5075/127/48001)
 
 # Presentations
+* (Feb 3–5, 2027) "Investigating the free anyon gas with neural network wavefunctions," upcoming invited talk, Ultra-Gapless Quantum Matter workshop, Princeton University
+* (Jan 25–29, 2027) "Intrinsic and non-intrinsic sign problems of topological phases," upcoming talk, The Quantum Monte Carlo Sign Problem: Structure, Complexity, and New Directions, IPAM, UCLA
+* (12/2026) "Anyonic Neural Quantum States," Center for Computational Quantum Physics, Flatiron Institute
 * (10/2026) "Anyonic neural network wavefunctions," Group Meeting, MIT
 * (10/2026) "Intrinsic and non-intrinsic sign problems in topological phases," Quantum Monte Carlo Group Meeting, Flatiron Institute
 * (10/2026) "Mapping the quantum limits of classical simulatability," Center for Quantum Phenomena Seminar, NYU
