@@ -1362,8 +1362,8 @@ FUNCTION {format.eprint}
       ""
         archivePrefix duplicate$ empty$ { pop$ "" } { ":" * }  if$ *
         swap$ *
-        primaryClass  duplicate$ empty$ { pop$ "" } { " [" swap$ * "]" * } if$ *
-        "{" swap$ * "} " *
+        % Use the same arXiv:identifier label regardless of subject metadata.
+        "{" swap$ * "}" *
       *
       eprint.command swap$ *
     }

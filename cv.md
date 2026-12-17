@@ -10,7 +10,7 @@ tags = ["syntax", "code", "cv"]
 
 # CV
 
-My most up-to-date CV can be downloaded in pdf format [here](/pdfs/leynaShackletonCV.pdf), and is also listed below. My Google Scholar page is linked [here](https://scholar.google.com/citations?user=VO6t9ZQAAAAJ&hl=en).
+[Download my CV (PDF)](/pdfs/leynaShackletonCV.pdf) · [Google Scholar](https://scholar.google.com/citations?user=VO6t9ZQAAAAJ&hl=en)
 
 Several papers of mine are listed under my old name, Henry Shackleton.
 
@@ -27,46 +27,46 @@ Several papers of mine are listed under my old name, Henry Shackleton.
   * Undergraduate thesis: [Diffusional Instabilities on Curved Manifolds](/pdfs/undergradThesis.pdf)
   * Thesis advisor: Mehran Kardar  
 # Publications and preprints:     
-- M. Koike, T. Senthil, and **L. Shackleton**, *Anyon-induced magnetic order: magnetization plateau transitions from chiral spin liquids*, arXiv:2612.18673. [[link]](https://arxiv.org/abs/2612.18673)
+- M. Koike, T. Senthil, and **L. Shackleton**, *Anyon-induced magnetic order: magnetization plateau transitions from chiral spin liquids*, arXiv:2612.18673. [[arXiv]](https://arxiv.org/abs/2612.18673)
 
-- A. Perez Fadon, P. M. Tam, **L. Shackleton**, *Anyonic Neural Network Wavefunctions*, arXiv:2610.23815. [[link]](https://arxiv.org/abs/2610.23815)
+- A. Perez Fadon, P. M. Tam, **L. Shackleton**, *Anyonic Neural Network Wavefunctions*, arXiv:2610.23815. [[arXiv]](https://arxiv.org/abs/2610.23815)
 
 - A. Feuerpfeil, **L. Shackleton**, A. Maity, R. Thomale, S. Sachdev, and Y. Iqbal, *Unifying Dirac Spin Liquids on Square and Shastry-Sutherland Lattices via Fermionic Deconfined Criticality*, SciPost Physics **21**, 111 (2026). [[journal]](https://doi.org/10.21468/SciPostPhys.21.5.111) [[arXiv]](https://arxiv.org/abs/2601.19980)
 
-- Y. Zhang, **L. Shackleton**, T. Senthil, *Pathways from a chiral superconductor to a composite Fermi liquid*, Phys. Rev. B **113**, 144510 (2026). [[link]](https://arxiv.org/abs/2509.21591)
+- Y. Zhang, **L. Shackleton**, T. Senthil, *Pathways from a chiral superconductor to a composite Fermi liquid*, Phys. Rev. B **113**, 144510 (2026). [[journal]](https://doi.org/10.1103/txjx-s4zx) [[arXiv]](https://arxiv.org/abs/2509.21591)
  
-- **L. Shackleton**, *Twisted quantum doubles are sign problem-free*, Phys. Rev. Lett. **136**, 186503 (2026). [[link]](https://arxiv.org/abs/2509.03708)
+- **L. Shackleton**, *Twisted quantum doubles are sign problem-free*, Phys. Rev. Lett. **136**, 186503 (2026). [[journal]](https://doi.org/10.1103/j6h1-hzyz) [[arXiv]](https://arxiv.org/abs/2509.03708)
 
-- A. Wietek, L. Staszewski, M. Ulaga, P.L. Ebert, H. Karlsson, S. Sarkar, **L. Shackleton**, A. Sinha, R.D. Soares, *XDiag: Exact Diagonalization for Quantum Many-Body Systems*, SciPost Phys. Codebases **70** (2026). [[link]](https://arxiv.org/abs/2505.02901)
+- A. Wietek, L. Staszewski, M. Ulaga, P.L. Ebert, H. Karlsson, S. Sarkar, **L. Shackleton**, A. Sinha, R.D. Soares, *XDiag: Exact Diagonalization for Quantum Many-Body Systems*, SciPost Phys. Codebases **70** (2026). [[journal]](https://doi.org/10.21468/SciPostPhysCodeb.70) [[arXiv]](https://arxiv.org/abs/2505.02901)
 
-- G. Gyawali, **L. Shackleton**, Z.-X. Luo, and M. Lawler, *The source of hardware-tailored codes and coding phases*, arXiv:2503.15483. [[link]](https://arxiv.org/abs/2503.15483)
+- G. Gyawali, **L. Shackleton**, Z.-X. Luo, and M. Lawler, *The source of hardware-tailored codes and coding phases*, arXiv:2503.15483. [[arXiv]](https://arxiv.org/abs/2503.15483)
 
 
-- **L. Shackleton** and S. Zhang, *Emergent polaronic correlations in doped spin liquids*, arXiv:2408.02190. [[link]](https://arxiv.org/abs/2408.02190)
+- **L. Shackleton** and S. Zhang, *Emergent polaronic correlations in doped spin liquids*, arXiv:2408.02190. [[arXiv]](https://arxiv.org/abs/2408.02190)
 
-- M. Christos, **L. Shackleton**, S. Sachdev, and Z.-X. Luo, *Deconfined quantum criticality of nodal d-wave superconductivity, Néel order and charge order on the square lattice at half-filling,*  Phys. Rev. Research *6*, 033018 (2024). [[link]](https://arxiv.org/abs/2402.09502)
+- M. Christos, **L. Shackleton**, S. Sachdev, and Z.-X. Luo, *Deconfined quantum criticality of nodal d-wave superconductivity, Néel order and charge order on the square lattice at half-filling,*  Phys. Rev. Research *6*, 033018 (2024). [[journal]](https://doi.org/10.1103/PhysRevResearch.6.033018) [[arXiv]](https://arxiv.org/abs/2402.09502)
 
-- L. E. Anderson, A. Laitinen, A. Zimmerman, T. Werkmeister, **L. Shackleton**, A. Kruchkov, T. Taniguchi, K. Watanabe, S. Sachdev, and P. Kim, *Magneto-Thermoelectric Transport in Graphene Quantum Dot with Strong Correlations*, Phys. Rev. Lett. **132**, 246502 (2024), (*Editor’s Suggestion*). [[link]](https://arxiv.org/abs/2401.08050)
+- L. E. Anderson, A. Laitinen, A. Zimmerman, T. Werkmeister, **L. Shackleton**, A. Kruchkov, T. Taniguchi, K. Watanabe, S. Sachdev, and P. Kim, *Magneto-Thermoelectric Transport in Graphene Quantum Dot with Strong Correlations*, Phys. Rev. Lett. **132**, 246502 (2024), (*Editor’s Suggestion*). [[journal]](https://doi.org/10.1103/PhysRevLett.132.246502) [[arXiv]](https://arxiv.org/abs/2401.08050)
 
-- **L. Shackleton** and S. Sachdev, *Sign-problem-free effective models of triangular lattice quantum antiferromagnets*, Phys. Rev. B **111**, 075101 (2025). [[link]](https://arxiv.org/abs/2311.01572)
+- **L. Shackleton** and S. Sachdev, *Sign-problem-free effective models of triangular lattice quantum antiferromagnets*, Phys. Rev. B **111**, 075101 (2025). [[journal]](https://doi.org/10.1103/PhysRevB.111.075101) [[arXiv]](https://arxiv.org/abs/2311.01572)
 
-- **L. Shackleton**, L. E. Anderson, P. Kim, and S. Sachdev, *Conductance and thermopower fluctuations in interacting quantum dots*, Phys. Rev. B **109**, 235109 (2024). [[link]](https://doi.org/10.48550/arXiv.2309.05741)
+- **L. Shackleton**, L. E. Anderson, P. Kim, and S. Sachdev, *Conductance and thermopower fluctuations in interacting quantum dots*, Phys. Rev. B **109**, 235109 (2024). [[journal]](https://doi.org/10.1103/PhysRevB.109.235109) [[arXiv]](https://arxiv.org/abs/2309.05741)
 
-- **L. Shackleton** and M. S. Scheurer, *An exactly solvable dissipative spin liquid*, Phys. Rev. B **109**, 085115 (2024). [[link]](https://doi.org/10.48550/arXiv.2307.05743)
+- **L. Shackleton** and M. S. Scheurer, *An exactly solvable dissipative spin liquid*, Phys. Rev. B **109**, 085115 (2024). [[journal]](https://doi.org/10.1103/PhysRevB.109.085115) [[arXiv]](https://arxiv.org/abs/2307.05743)
 
-- M. Christos, Z.-X. Luo, **L. Shackleton**, Y.-H. Zhang, M. S. Scheurer, and S. Sachdev, *A Model of d-Wave Superconductivity, Antiferromagnetism, and Charge Order on the Square Lattice*, Proceedings of the National Academy of Sciences **120**, e2302701120 (2023). [[link]](https://doi.org/10.1073/pnas.2302701120)
+- M. Christos, Z.-X. Luo, **L. Shackleton**, Y.-H. Zhang, M. S. Scheurer, and S. Sachdev, *A Model of d-Wave Superconductivity, Antiferromagnetism, and Charge Order on the Square Lattice*, Proceedings of the National Academy of Sciences **120**, e2302701120 (2023). [[journal]](https://doi.org/10.1073/pnas.2302701120) [[arXiv]](https://arxiv.org/abs/2302.07885)
 
-- **L. Shackleton** and S. Sachdev, *Anisotropic Deconfined Criticality in Dirac Spin Liquids*, Journal of High Energy Physics **2022**, 141 (2022). [[link]](https://doi.org/10.1007/JHEP07(2022)141)
+- **L. Shackleton** and S. Sachdev, *Anisotropic Deconfined Criticality in Dirac Spin Liquids*, Journal of High Energy Physics **2022**, 141 (2022). [[journal]](https://doi.org/10.1007/JHEP07(2022)141) [[arXiv]](https://arxiv.org/abs/2203.01962)
 
-- **L. Shackleton**, A. Thomson, and S. Sachdev, *Deconfined Criticality and a Gapless $\mathbb{Z}_2$ Spin Liquid in the Square-Lattice Antiferromagnet*, Phys. Rev. B **104**, 045110 (2021). [[link]](https://doi.org/10.1103/PhysRevB.104.045110)
+- **L. Shackleton**, A. Thomson, and S. Sachdev, *Deconfined Criticality and a Gapless $\mathbb{Z}_2$ Spin Liquid in the Square-Lattice Antiferromagnet*, Phys. Rev. B **104**, 045110 (2021). [[journal]](https://doi.org/10.1103/PhysRevB.104.045110) [[arXiv]](https://arxiv.org/abs/2104.09537)
 
-- **L. Shackleton**, A. Wietek, A. Georges, and S. Sachdev, *Quantum Phase Transition at Nonzero Doping in a Random t-J Model*, Phys. Rev. Lett. **126**, 136602 (2021). [[link]](https://doi.org/10.1103/PhysRevLett.126.136602)
+- **L. Shackleton**, A. Wietek, A. Georges, and S. Sachdev, *Quantum Phase Transition at Nonzero Doping in a Random t-J Model*, Phys. Rev. Lett. **126**, 136602 (2021). [[journal]](https://doi.org/10.1103/PhysRevLett.126.136602) [[arXiv]](https://arxiv.org/abs/2012.06589)
 
-- **L. Shackleton** and M. S. Scheurer, *Protection of Parity-Time Symmetry in Topological Many-Body Systems: Non-Hermitian Toric Code and Fracton Models*, Phys. Rev. Research **2**, 033022 (2020). [[link]](https://doi.org/10.1103/PhysRevResearch.2.033022)
+- **L. Shackleton** and M. S. Scheurer, *Protection of Parity-Time Symmetry in Topological Many-Body Systems: Non-Hermitian Toric Code and Fracton Models*, Phys. Rev. Research **2**, 033022 (2020). [[journal]](https://doi.org/10.1103/PhysRevResearch.2.033022) [[arXiv]](https://arxiv.org/abs/2005.09668)
 
-- Nivedita, **L. Shackleton**, and S. Sachdev, *Spectral Form Factors of Clean and Random Quantum Ising Chains*, Phys. Rev. E **101**, 042136 (2020). [[pdf]](https://doi.org/10.1103/PhysRevE.101.042136)
+- Nivedita, **L. Shackleton**, and S. Sachdev, *Spectral Form Factors of Clean and Random Quantum Ising Chains*, Phys. Rev. E **101**, 042136 (2020). [[journal]](https://doi.org/10.1103/PhysRevE.101.042136) [[arXiv]](https://arxiv.org/abs/2001.06732)
 
-- J. R. Frank, J. Guven, M. Kardar, and **L. Shackleton**, *Pinning of diffusional patterns by non-uniform curvature*, Europhysics Letters **127**, 48001 (2019). [[link]](https://doi.org/10.1209/0295-5075/127/48001)
+- J. R. Frank, J. Guven, M. Kardar, and **L. Shackleton**, *Pinning of diffusional patterns by non-uniform curvature*, Europhysics Letters **127**, 48001 (2019). [[journal]](https://doi.org/10.1209/0295-5075/127/48001) [[arXiv]](https://arxiv.org/abs/1901.09900)
 
 # Presentations
 * (Feb 3–5, 2027) "Investigating the free anyon gas with neural network wavefunctions," upcoming invited talk, Ultra-Gapless Quantum Matter workshop, Princeton University
